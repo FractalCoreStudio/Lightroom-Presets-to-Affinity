@@ -1,0 +1,19 @@
+{
+  "manifestVersion": 1,
+  "id": "com.colorwav3.lr-preset-importer",
+  "name": "Lightroom Preset Importer",
+  "version": "1.0.0",
+  "description": "Import Adobe Lightroom .xmp and .lrtemplate presets and convert them to native Affinity adjustment layers.",
+  "author": "Colorwav3",
+  "homepage": "https://github.com/Colorwav3/Lightroom-Presets-to-Affinity",
+  "panels": [
+    {
+      "id": "lr-preset-importer",
+      "title": "LR Preset Importer",
+      "src": "src/panel/index.html",
+      "minWidth": 280,
+      "defaultWidth": 320,
+      "maxWidth": 520
+    }
+  ]
+}
