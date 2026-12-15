@@ -9,7 +9,7 @@
     "lint": "eslint src/**/*.js"
   },
   "devDependencies": {
-    "esbuild": "^0.20.0",
+    "esbuild": "^0.28.2",
     "eslint": "^9.0.0"
   }
 }
